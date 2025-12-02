@@ -1,0 +1,97 @@
+ /* Quita margenes y centra todo */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 50px;
+        }
+
+        /* Contenedor principal de la tarjeta */
+        .tarjeta {
+            background-color: white;
+            width: 300px;
+            margin: 0 auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Parte superior morada */
+        .cabecera {
+            background-color: #8b5cf6;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+
+        /* Imagen redonda */
+        .cabecera img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+        /* Nombre en la cabecera */
+        .cabecera h2 {
+            color: white;
+            margin: 10px 0 5px 0;
+        }
+
+        /* Profesión en la cabecera */
+        .cabecera p {
+            color: #e9d5ff;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Contenido de abajo */
+        .contenido {
+            padding: 20px;
+        }
+
+        /* Titulo de la seccion */
+        .contenido h3 {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        /* Lista sin puntos */
+        .datos {
+            list-style: none;
+            padding: 0;
+        }
+
+        /* Cada linea de información */
+        .datos li {
+            padding: 8px 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Emoticono de cada linea */
+        .datos li span {
+            margin-right: 10px;
+        }
+
+        /* Botones de redes */
+        .redes {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        /* Cada boton de red social */
+        .redes a {
+            background-color: #8b5cf6;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        /* Efecto cuando pasas el mouse */
+        .redes a:hover {
+            background-color: #7c3aed;
+        }
